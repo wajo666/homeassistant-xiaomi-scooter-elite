@@ -1,0 +1,23 @@
+{
+  "domain": "xiaomi_scooter_elite",
+  "name": "Xiaomi Electric Scooter (BLE)",
+  "bluetooth": [
+    {
+      "service_data_uuid": "0000fe95-0000-1000-8000-00805f9b34fb",
+      "connectable": true
+    }
+  ],
+  "codeowners": [
+    "@wajo666"
+  ],
+  "config_flow": true,
+  "dependencies": [
+    "bluetooth"
+  ],
+  "documentation": "https://github.com/wajo666/homeassistant-xiaomi-scooter-elite",
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/wajo666/homeassistant-xiaomi-scooter-elite/issues",
+  "requirements": [],
+  "version": "0.2.0"
+}

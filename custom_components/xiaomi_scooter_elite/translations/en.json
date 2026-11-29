@@ -1,0 +1,146 @@
+{
+  "config": {
+    "flow_title": "{name}",
+    "step": {
+      "user": {
+        "title": "Xiaomi electric scooter",
+        "description": "Pick your Xiaomi account region. Next you get a login link to open and approve; no password is typed here. The BLE key is then downloaded automatically and you only enter the scooter PIN.",
+        "data": {
+          "region": "Account region",
+          "manual": "Manual setup (paste the key instead of signing in)"
+        }
+      },
+      "qr": {
+        "title": "Approve the login",
+        "description": "Open this link in a browser on a device already signed in to your Xiaomi account, then press **Sign in** to approve:\n\n{url}\n\nThis dialog keeps waiting. If a link expires, a fresh one appears automatically; open the newest link."
+      },
+      "select": {
+        "title": "Choose scooter",
+        "data": {
+          "did": "Scooter"
+        }
+      },
+      "pin": {
+        "title": "Scooter PIN",
+        "description": "{model}: enter the PIN you set when pairing the scooter in the Mi Home app.",
+        "data": {
+          "pin": "PIN"
+        }
+      },
+      "manual": {
+        "title": "Manual setup",
+        "description": "Paste the encrypted BLE key (64 hex characters, the result of the Xiaomi cloud call share/askbluetoothkey for this scooter) together with the Bluetooth MAC and PIN. See the README for how to get the key.",
+        "data": {
+          "address": "Bluetooth MAC",
+          "model": "Model",
+          "enc_key": "Encrypted BLE key (64 hex)",
+          "pin": "PIN",
+          "region": "Account region"
+        }
+      }
+    },
+    "progress": {
+      "wait_for_login": "Open this link in a browser on a device signed in to your Xiaomi account, then press Sign in to approve:\n\n{url}\n\nKeep this open; when a link expires a fresh one appears here automatically."
+    },
+    "error": {
+      "key": "Could not download the BLE key for this scooter.",
+      "invalid_pin": "The PIN must be 4 to 8 digits.",
+      "invalid_key": "The key must be 64 hexadecimal characters.",
+      "unknown": "Unexpected error."
+    },
+    "abort": {
+      "login_failed": "Could not start the Xiaomi login. Try again.",
+      "login_timeout": "The login was not approved in time. Start again.",
+      "no_scooters": "No Xiaomi scooter found on this account/region.",
+      "unsupported_model": "No supported scooter on this account. Found: {models}. Supported: Xiaomi Electric Scooter Elite, 4 Pro (2nd Gen).",
+      "not_supported": "This Xiaomi Bluetooth device is not a supported scooter.",
+      "already_configured": "This scooter is already set up."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Options",
+        "data": {
+          "scan_interval": "Minimum time between reads (seconds)"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "battery": {
+        "name": "Battery"
+      },
+      "range_km": {
+        "name": "Range"
+      },
+      "total_km": {
+        "name": "Total mileage"
+      },
+      "mode": {
+        "name": "Mode"
+      },
+      "temperature": {
+        "name": "Motor temperature"
+      },
+      "voltage": {
+        "name": "Battery voltage"
+      },
+      "current": {
+        "name": "Battery current"
+      },
+      "battery_temp": {
+        "name": "Battery temp"
+      },
+      "battery_status": {
+        "name": "Battery status"
+      },
+      "power": {
+        "name": "Power"
+      },
+      "charge_state": {
+        "name": "Charge state"
+      },
+      "battery_serial": {
+        "name": "Battery serial"
+      },
+      "battery_mfg_date": {
+        "name": "Battery manufacture date"
+      },
+      "remaining_capacity": {
+        "name": "Remaining capacity"
+      },
+      "capacity_throughput": {
+        "name": "Capacity throughput"
+      },
+      "energy_throughput": {
+        "name": "Energy throughput"
+      },
+      "cycles": {
+        "name": "Battery cycles"
+      },
+      "overdischarge": {
+        "name": "Over-discharge events"
+      },
+      "bms_firmware": {
+        "name": "BMS firmware"
+      },
+      "activation": {
+        "name": "Activation date"
+      },
+      "last_ride_km": {
+        "name": "Last ride distance"
+      },
+      "last_ride_duration_s": {
+        "name": "Last ride duration"
+      },
+      "rides_count": {
+        "name": "Rides logged"
+      },
+      "firmware": {
+        "name": "Firmware version"
+      }
+    }
+  }
+}

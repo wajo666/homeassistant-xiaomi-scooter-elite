@@ -1,0 +1,146 @@
+{
+  "config": {
+    "flow_title": "{name}",
+    "step": {
+      "user": {
+        "title": "Xiaomi elektrická kolobežka",
+        "description": "Vyberte región Xiaomi účtu. Potom dostanete prihlasovací odkaz, ktorý otvoríte a potvrdíte; heslo sa tu nezadáva. BLE kľúč sa stiahne automaticky a zadáte len PIN kolobežky.",
+        "data": {
+          "region": "Región účtu",
+          "manual": "Ručné nastavenie (vložiť kľúč namiesto prihlásenia)"
+        }
+      },
+      "qr": {
+        "title": "Potvrďte prihlásenie",
+        "description": "Otvorte tento odkaz v prehliadači na zariadení prihlásenom do Xiaomi účtu a potvrďte **Prihlásiť**:\n\n{url}\n\nTento dialóg čaká. Keď odkaz vyprší, automaticky sa zobrazí nový; otvorte najnovší."
+      },
+      "select": {
+        "title": "Vyberte kolobežku",
+        "data": {
+          "did": "Kolobežka"
+        }
+      },
+      "pin": {
+        "title": "PIN kolobežky",
+        "description": "{model}: zadajte PIN, ktorý ste nastavili pri párovaní v aplikácii Mi Home.",
+        "data": {
+          "pin": "PIN"
+        }
+      },
+      "manual": {
+        "title": "Ručné nastavenie",
+        "description": "Vložte šifrovaný BLE kľúč (64 hex znakov, výsledok volania Xiaomi cloudu share/askbluetoothkey pre túto kolobežku), Bluetooth MAC a PIN. Ako získať kľúč, je v README.",
+        "data": {
+          "address": "Bluetooth MAC",
+          "model": "Model",
+          "enc_key": "Šifrovaný BLE kľúč (64 hex)",
+          "pin": "PIN",
+          "region": "Región účtu"
+        }
+      }
+    },
+    "progress": {
+      "wait_for_login": "Otvorte tento odkaz v prehliadači na zariadení prihlásenom do Xiaomi účtu a potvrďte Prihlásiť:\n\n{url}\n\nNechajte toto okno otvorené; keď odkaz vyprší, automaticky sa zobrazí nový."
+    },
+    "error": {
+      "key": "BLE kľúč pre túto kolobežku sa nepodarilo stiahnuť.",
+      "invalid_pin": "PIN musí mať 4 až 8 číslic.",
+      "invalid_key": "Kľúč musí mať 64 hexadecimálnych znakov.",
+      "unknown": "Neočakávaná chyba."
+    },
+    "abort": {
+      "login_failed": "Prihlásenie do Xiaomi sa nepodarilo spustiť. Skúste znova.",
+      "login_timeout": "Prihlásenie nebolo potvrdené včas. Začnite znova.",
+      "no_scooters": "Na tomto účte/regióne sa nenašla žiadna Xiaomi kolobežka.",
+      "unsupported_model": "Na účte nie je podporovaná kolobežka. Nájdené: {models}. Podporované: Xiaomi Electric Scooter Elite, 4 Pro (2nd Gen).",
+      "not_supported": "Toto Xiaomi Bluetooth zariadenie nie je podporovaná kolobežka.",
+      "already_configured": "Táto kolobežka je už nastavená."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Možnosti",
+        "data": {
+          "scan_interval": "Minimálny čas medzi čítaniami (sekundy)"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "battery": {
+        "name": "Batéria"
+      },
+      "range_km": {
+        "name": "Dojazd"
+      },
+      "total_km": {
+        "name": "Celkový nájazd"
+      },
+      "mode": {
+        "name": "Režim"
+      },
+      "temperature": {
+        "name": "Teplota motora"
+      },
+      "voltage": {
+        "name": "Napätie batérie"
+      },
+      "current": {
+        "name": "Prúd batérie"
+      },
+      "battery_temp": {
+        "name": "Teplota batérie"
+      },
+      "battery_status": {
+        "name": "Stav batérie"
+      },
+      "power": {
+        "name": "Výkon"
+      },
+      "charge_state": {
+        "name": "Nabíjanie"
+      },
+      "battery_serial": {
+        "name": "Sériové číslo batérie"
+      },
+      "battery_mfg_date": {
+        "name": "Dátum výroby batérie"
+      },
+      "remaining_capacity": {
+        "name": "Zostávajúca kapacita"
+      },
+      "capacity_throughput": {
+        "name": "Prečerpaná kapacita"
+      },
+      "energy_throughput": {
+        "name": "Prečerpaná energia"
+      },
+      "cycles": {
+        "name": "Cykly batérie"
+      },
+      "overdischarge": {
+        "name": "Hlboké vybitia"
+      },
+      "bms_firmware": {
+        "name": "Firmvér BMS"
+      },
+      "activation": {
+        "name": "Dátum aktivácie"
+      },
+      "last_ride_km": {
+        "name": "Posledná jazda – vzdialenosť"
+      },
+      "last_ride_duration_s": {
+        "name": "Posledná jazda – trvanie"
+      },
+      "rides_count": {
+        "name": "Zaznamenané jazdy"
+      },
+      "firmware": {
+        "name": "Verzia firmvéru"
+      }
+    }
+  }
+}
