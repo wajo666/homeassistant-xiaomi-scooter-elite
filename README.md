@@ -90,4 +90,4 @@ CI runs hassfest, the HACS validation and the tests.
 - Xiaomi cloud API calls: [Xiaomi-cloud-tokens-extractor](https://github.com/PiotrMachowski/Xiaomi-cloud-tokens-extractor) by Piotr Machowski (MIT).
 - Property map of the Elite: reverse engineered and verified on a real scooter.
 
-License: [MIT](LICENSE).
+License: [MIT](LICENSE); third-party notices in [NOTICE](NOTICE).
