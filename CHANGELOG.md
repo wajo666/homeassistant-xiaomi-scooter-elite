@@ -1,5 +1,10 @@
 # Changelog
 
+## [0.2.1] - 2026-11-29
+
+### Added
+- Brand icon (shown in Home Assistant and HACS).
+
 ## [0.2.0] - 2026-11-29
 
 First public release.
